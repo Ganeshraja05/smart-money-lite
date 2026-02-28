@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+    SmartMoney Lite - Personal Finance Planner
+    
+    PERMISSIONS REQUIRED: NONE
+    
+    This app uses only SharedPreferences for data storage,
+    which requires no special permissions as it uses internal app storage.
+    
+    No internet, camera, external storage, or other permissions needed.
+    This makes the app lightweight and privacy-friendly.
+    -->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartMoneyLite"
+        tools:targetApi="31">
+
+        <!-- Main Activity - Navigation Hub -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SmartMoneyLite">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Module 1: Expense Tracker -->
+        <activity
+            android:name=".ExpenseTrackerActivity"
+            android:exported="false"
+            android:label="@string/expense_tracker_title"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 2: Loan & SIP Calculator -->
+        <activity
+            android:name=".LoanSipCalculatorActivity"
+            android:exported="false"
+            android:label="@string/loan_sip_title"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 3: Retirement Planner -->
+        <activity
+            android:name=".RetirementPlannerActivity"
+            android:exported="false"
+            android:label="@string/retirement_title"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 4: Investment Calculator -->
+        <activity
+            android:name=".InvestmentCalculatorActivity"
+            android:exported="false"
+            android:label="@string/investment_title"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 5: Goal Planner -->
+        <activity
+            android:name=".GoalPlannerActivity"
+            android:exported="false"
+            android:label="@string/goal_planner_title"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 6: Health Score -->
+        <activity
+            android:name=".HealthScoreActivity"
+            android:exported="false"
+            android:label="@string/health_score_title"
+            android:parentActivityName=".MainActivity" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,2 @@
+com.smartmoney.lite.test:style/WhiteBackgroundTheme = 0x7f010001
+com.smartmoney.lite.test:style/WhiteBackgroundDialogTheme = 0x7f010000

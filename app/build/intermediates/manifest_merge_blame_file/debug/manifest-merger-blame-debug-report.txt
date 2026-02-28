@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.smartmoney.lite"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.smartmoney.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.smartmoney.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16    <!--
+17    SmartMoney Lite - Personal Finance Planner
+18    
+19    PERMISSIONS REQUIRED: NONE
+20    
+21    This app uses only SharedPreferences for data storage,
+22    which requires no special permissions as it uses internal app storage.
+23    
+24    No internet, camera, external storage, or other permissions needed.
+25    This makes the app lightweight and privacy-friendly.
+26    -->
+27    <application
+27-->D:\smart money lite\app\src\main\AndroidManifest.xml:17:5-82:19
+28        android:allowBackup="true"
+28-->D:\smart money lite\app\src\main\AndroidManifest.xml:18:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.9.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+30        android:dataExtractionRules="@xml/data_extraction_rules"
+30-->D:\smart money lite\app\src\main\AndroidManifest.xml:19:9-65
+31        android:debuggable="true"
+32        android:extractNativeLibs="true"
+33        android:fullBackupContent="@xml/backup_rules"
+33-->D:\smart money lite\app\src\main\AndroidManifest.xml:20:9-54
+34        android:icon="@mipmap/ic_launcher"
+34-->D:\smart money lite\app\src\main\AndroidManifest.xml:21:9-43
+35        android:label="@string/app_name"
+35-->D:\smart money lite\app\src\main\AndroidManifest.xml:22:9-41
+36        android:roundIcon="@mipmap/ic_launcher_round"
+36-->D:\smart money lite\app\src\main\AndroidManifest.xml:23:9-54
+37        android:supportsRtl="true"
+37-->D:\smart money lite\app\src\main\AndroidManifest.xml:24:9-35
+38        android:theme="@style/Theme.SmartMoneyLite" >
+38-->D:\smart money lite\app\src\main\AndroidManifest.xml:25:9-52
+39
+40        <!-- Main Activity - Navigation Hub -->
+41        <activity
+41-->D:\smart money lite\app\src\main\AndroidManifest.xml:29:9-38:20
+42            android:name="com.smartmoney.lite.MainActivity"
+42-->D:\smart money lite\app\src\main\AndroidManifest.xml:30:13-41
+43            android:exported="true"
+43-->D:\smart money lite\app\src\main\AndroidManifest.xml:31:13-36
+44            android:label="@string/app_name"
+44-->D:\smart money lite\app\src\main\AndroidManifest.xml:32:13-45
+45            android:theme="@style/Theme.SmartMoneyLite" >
+45-->D:\smart money lite\app\src\main\AndroidManifest.xml:33:13-56
+46            <intent-filter>
+46-->D:\smart money lite\app\src\main\AndroidManifest.xml:34:13-37:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->D:\smart money lite\app\src\main\AndroidManifest.xml:35:17-69
+47-->D:\smart money lite\app\src\main\AndroidManifest.xml:35:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->D:\smart money lite\app\src\main\AndroidManifest.xml:36:17-77
+49-->D:\smart money lite\app\src\main\AndroidManifest.xml:36:27-74
+50            </intent-filter>
+51        </activity>
+52
+53        <!-- Module 1: Expense Tracker -->
+54        <activity
+54-->D:\smart money lite\app\src\main\AndroidManifest.xml:41:9-45:58
+55            android:name="com.smartmoney.lite.ExpenseTrackerActivity"
+55-->D:\smart money lite\app\src\main\AndroidManifest.xml:42:13-51
+56            android:exported="false"
+56-->D:\smart money lite\app\src\main\AndroidManifest.xml:43:13-37
+57            android:label="@string/expense_tracker_title"
+57-->D:\smart money lite\app\src\main\AndroidManifest.xml:44:13-58
+58            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+58-->D:\smart money lite\app\src\main\AndroidManifest.xml:45:13-55
+59
+60        <!-- Module 2: Loan & SIP Calculator -->
+61        <activity
+61-->D:\smart money lite\app\src\main\AndroidManifest.xml:48:9-52:58
+62            android:name="com.smartmoney.lite.LoanSipCalculatorActivity"
+62-->D:\smart money lite\app\src\main\AndroidManifest.xml:49:13-54
+63            android:exported="false"
+63-->D:\smart money lite\app\src\main\AndroidManifest.xml:50:13-37
+64            android:label="@string/loan_sip_title"
+64-->D:\smart money lite\app\src\main\AndroidManifest.xml:51:13-51
+65            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+65-->D:\smart money lite\app\src\main\AndroidManifest.xml:52:13-55
+66
+67        <!-- Module 3: Retirement Planner -->
+68        <activity
+68-->D:\smart money lite\app\src\main\AndroidManifest.xml:55:9-59:58
+69            android:name="com.smartmoney.lite.RetirementPlannerActivity"
+69-->D:\smart money lite\app\src\main\AndroidManifest.xml:56:13-54
+70            android:exported="false"
+70-->D:\smart money lite\app\src\main\AndroidManifest.xml:57:13-37
+71            android:label="@string/retirement_title"
+71-->D:\smart money lite\app\src\main\AndroidManifest.xml:58:13-53
+72            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+72-->D:\smart money lite\app\src\main\AndroidManifest.xml:59:13-55
+73
+74        <!-- Module 4: Investment Calculator -->
+75        <activity
+75-->D:\smart money lite\app\src\main\AndroidManifest.xml:62:9-66:58
+76            android:name="com.smartmoney.lite.InvestmentCalculatorActivity"
+76-->D:\smart money lite\app\src\main\AndroidManifest.xml:63:13-57
+77            android:exported="false"
+77-->D:\smart money lite\app\src\main\AndroidManifest.xml:64:13-37
+78            android:label="@string/investment_title"
+78-->D:\smart money lite\app\src\main\AndroidManifest.xml:65:13-53
+79            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+79-->D:\smart money lite\app\src\main\AndroidManifest.xml:66:13-55
+80
+81        <!-- Module 5: Goal Planner -->
+82        <activity
+82-->D:\smart money lite\app\src\main\AndroidManifest.xml:69:9-73:58
+83            android:name="com.smartmoney.lite.GoalPlannerActivity"
+83-->D:\smart money lite\app\src\main\AndroidManifest.xml:70:13-48
+84            android:exported="false"
+84-->D:\smart money lite\app\src\main\AndroidManifest.xml:71:13-37
+85            android:label="@string/goal_planner_title"
+85-->D:\smart money lite\app\src\main\AndroidManifest.xml:72:13-55
+86            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+86-->D:\smart money lite\app\src\main\AndroidManifest.xml:73:13-55
+87
+88        <!-- Module 6: Health Score -->
+89        <activity
+89-->D:\smart money lite\app\src\main\AndroidManifest.xml:76:9-80:58
+90            android:name="com.smartmoney.lite.HealthScoreActivity"
+90-->D:\smart money lite\app\src\main\AndroidManifest.xml:77:13-48
+91            android:exported="false"
+91-->D:\smart money lite\app\src\main\AndroidManifest.xml:78:13-37
+92            android:label="@string/health_score_title"
+92-->D:\smart money lite\app\src\main\AndroidManifest.xml:79:13-55
+93            android:parentActivityName="com.smartmoney.lite.MainActivity" />
+93-->D:\smart money lite\app\src\main\AndroidManifest.xml:80:13-55
+94
+95        <provider
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+96            android:name="androidx.startup.InitializationProvider"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+97            android:authorities="com.smartmoney.lite.androidx-startup"
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+98            android:exported="false" >
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+99            <meta-data
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+101                android:value="androidx.startup" />
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5593a3512b14e7f0f3d53e2cd26febdd\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5ca9abe7f993b7cb4a424a2694276b9c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+103-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5ca9abe7f993b7cb4a424a2694276b9c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+104                android:value="androidx.startup" />
+104-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\5ca9abe7f993b7cb4a424a2694276b9c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+105            <meta-data
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+107                android:value="androidx.startup" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+108        </provider>
+109
+110        <receiver
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+111            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+112            android:directBootAware="false"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+113            android:enabled="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+114            android:exported="true"
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+115            android:permission="android.permission.DUMP" >
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+117                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+120                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+123                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+126                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\0ac7c34e0161ba6d4c860c8772efd642\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+127            </intent-filter>
+128        </receiver>
+129    </application>
+130
+131</manifest>

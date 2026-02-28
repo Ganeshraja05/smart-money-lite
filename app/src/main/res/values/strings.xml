@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SmartMoney Lite</string>
+    
+    <!-- Activity Titles -->
+    <string name="expense_tracker_title">Expense Tracker</string>
+    <string name="loan_sip_title">Loan &amp; SIP Calculator</string>
+    <string name="retirement_title">Retirement Planner</string>
+    
+    <!-- Main Activity -->
+    <string name="main_subtitle">Your Personal Finance Companion</string>
+    <string name="expense_tracker_desc">Track daily expenses by category</string>
+    <string name="loan_sip_desc">Calculate EMI and SIP returns</string>
+    <string name="retirement_desc">Plan your retirement corpus</string>
+    
+    <!-- Expense Tracker Module -->
+    <string name="enter_amount">Enter Amount (₹)</string>
+    <string name="select_category">Select Category</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="food">Food</string>
+    <string name="travel">Travel</string>
+    <string name="others">Others</string>
+    <string name="reset_all">Reset All Data</string>
+    <string name="reset_confirm">Are you sure you want to delete all expenses?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="no_expenses">No expenses recorded yet</string>
+    
+    <!-- Loan Calculator -->
+    <string name="loan_calculator">Loan Calculator</string>
+    <string name="sip_calculator">SIP Calculator</string>
+    <string name="principal_amount">Principal Amount (₹)</string>
+    <string name="interest_rate">Interest Rate (% p.a.)</string>
+    <string name="tenure_years">Tenure (Years)</string>
+    <string name="calculate">Calculate</string>
+    <string name="monthly_emi">Monthly EMI</string>
+    <string name="total_interest">Total Interest</string>
+    <string name="total_payable">Total Payable</string>
+    
+    <!-- SIP Calculator -->
+    <string name="monthly_investment">Monthly Investment (₹)</string>
+    <string name="expected_return">Expected Return (% p.a.)</string>
+    <string name="duration_years">Duration (Years)</string>
+    <string name="total_invested">Total Invested</string>
+    <string name="maturity_amount">Maturity Amount</string>
+    <string name="wealth_gained">Wealth Gained</string>
+    
+    <!-- Retirement Planner -->
+    <string name="current_age">Current Age</string>
+    <string name="retirement_age">Retirement Age</string>
+    <string name="monthly_expense">Monthly Expense (₹)</string>
+    <string name="inflation_rate">Inflation Rate (% p.a.)</string>
+    <string name="expected_return_rate">Expected Return (% p.a.)</string>
+    <string name="calculate_plan">Calculate Plan</string>
+    <string name="years_to_retirement">Years to Retirement</string>
+    <string name="future_monthly_expense">Future Monthly Expense</string>
+    <string name="required_corpus">Required Corpus</string>
+    <string name="suggested_monthly_sip">Suggested Monthly SIP</string>
+    <string name="save_plan">Save Plan</string>
+    <string name="load_saved">Load Saved Plan</string>
+    <string name="plan_saved">Plan saved successfully!</string>
+    <string name="no_saved_plan">No saved plan found</string>
+    
+    <!-- Common -->
+    <string name="error_empty_fields">Please fill all fields</string>
+    <string name="error_invalid_input">Please enter valid numbers</string>
+    <string name="success">Success</string>
+    <string name="expense_added">Expense added successfully!</string>
+    
+    <!-- Investment Calculator Module -->
+    <string name="investment_title">Investment Calculator</string>
+    <string name="investment_desc">FD, PPF &amp; Gold returns</string>
+    
+    <!-- FD Calculator -->
+    <string name="fd_calculator">FD Calculator</string>
+    <string name="deposit_amount">Deposit Amount (₹)</string>
+    <string name="fd_interest_rate">Interest Rate (% p.a.)</string>
+    <string name="fd_tenure">Tenure (Years)</string>
+    <string name="simple_interest">Simple Interest</string>
+    <string name="compound_interest">Compound Interest</string>
+    <string name="simple_maturity">Simple Interest Maturity</string>
+    <string name="compound_maturity">Compound Interest Maturity</string>
+    <string name="interest_earned">Interest Earned</string>
+    <string name="extra_earnings">Extra Earnings (Compound)</string>
+    <string name="quarterly_compounding">* Compound interest calculated quarterly</string>
+    
+    <!-- PPF Calculator -->
+    <string name="ppf_calculator">PPF Calculator</string>
+    <string name="yearly_deposit">Yearly Deposit (₹)</string>
+    <string name="ppf_rate_info">Current PPF Rate: 7.1% p.a.</string>
+    <string name="ppf_tenure_info">Lock-in Period: 15 Years</string>
+    <string name="ppf_max_info">Maximum Deposit: ₹1,50,000/year</string>
+    <string name="total_deposit">Total Deposit</string>
+    <string name="ppf_maturity">Maturity Amount (15 Years)</string>
+    <string name="ppf_interest_earned">Interest Earned</string>
+    <string name="ppf_disclaimer">* Rate subject to quarterly revision by Govt. of India</string>
+    
+    <!-- Gold/Investment Calculator -->
+    <string name="gold_calculator">Investment Compare</string>
+    <string name="investment_amount">Investment Amount (₹)</string>
+    <string name="investment_duration">Duration (Years)</string>
+    <string name="expected_return_percent">Expected Return (% p.a.)</string>
+    <string name="compare_investments">Compare Options</string>
+    <string name="future_value">Future Value</string>
+    <string name="total_returns">Total Returns</string>
+    <string name="return_percentage">Return Percentage</string>
+    <string name="gold_return">Gold (~8%)</string>
+    <string name="fd_return">FD (~7%)</string>
+    <string name="equity_moderate">Equity Moderate (~12%)</string>
+    <string name="equity_aggressive">Equity Aggressive (~15%)</string>
+    <string name="investment_disclaimer">* Returns are indicative based on historical averages</string>
+    
+    <!-- Goal Planner -->
+    <string name="goal_planner_title">Goal Planner</string>
+    <string name="goal_planner_desc">Plan and track financial goals</string>
+    
+    <!-- Health Score -->
+    <string name="health_score_title">Health Score</string>
+    <string name="health_score_desc">Check your financial wellness</string>
+</resources>

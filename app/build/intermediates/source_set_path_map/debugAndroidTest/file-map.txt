@@ -1,0 +1,6 @@
+com.smartmoney.lite.test.app-core-1.5.0-0 C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\43422cc09132daa9f777038f40928b81\transformed\core-1.5.0\res
+com.smartmoney.lite.test.app-annotation-experimental-1.3.0-1 C:\Users\Ganes\.gradle\caches\9.0-milestone-1\transforms\910a43f7a3e2246dae383bc0ecc7f4cd\transformed\annotation-experimental-1.3.0\res
+com.smartmoney.lite.test.app-androidTest-2 D:\smart money lite\app\build\generated\res\resValues\androidTest\debug
+com.smartmoney.lite.test.app-mergeDebugAndroidTestResources-3 D:\smart money lite\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.smartmoney.lite.test.app-mergeDebugAndroidTestResources-4 D:\smart money lite\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.smartmoney.lite.test.app-merged_res-5 D:\smart money lite\app\build\intermediates\merged_res\debugAndroidTest

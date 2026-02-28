@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Modern Blue Theme -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="primary_variant">#1976D2</color>
+    
+    <!-- Secondary Colors - Accent Teal -->
+    <color name="secondary">#00897B</color>
+    <color name="secondary_dark">#00695C</color>
+    <color name="secondary_light">#4DB6AC</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Category Colors -->
+    <color name="category_food">#E91E63</color>
+    <color name="category_travel">#3F51B5</color>
+    <color name="category_others">#FF9800</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Card Colors for Main Menu -->
+    <color name="card_expense">#E3F2FD</color>
+    <color name="card_calculator">#E8F5E9</color>
+    <color name="card_retirement">#FFF3E0</color>
+    <color name="card_sip">#E8F5E9</color>
+    <color name="card_loan">#E3F2FD</color>
+    <color name="card_health">#FCE4EC</color>
+    
+    <!-- Icon Colors -->
+    <color name="icon_expense">#1565C0</color>
+    <color name="icon_calculator">#2E7D32</color>
+    <color name="icon_retirement">#E65100</color>
+    
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+    
+    <!-- Material Design Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Investment Calculator Colors -->
+    <color name="card_investment">#F3E5F5</color>
+    <color name="icon_investment">#7B1FA2</color>
+    <color name="fd_color">#5E35B1</color>
+    <color name="fd_color_light">#EDE7F6</color>
+    <color name="ppf_color">#00838F</color>
+    <color name="ppf_color_light">#E0F7FA</color>
+    <color name="gold_color">#FF8F00</color>
+    <color name="gold_color_light">#FFF8E1</color>
+    
+    <!-- Comparison Colors -->
+    <color name="comparison_better">#2E7D32</color>
+    <color name="comparison_worse">#C62828</color>
+</resources>
